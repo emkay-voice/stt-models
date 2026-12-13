@@ -60,6 +60,10 @@ name under emkay-voice. It needs the repository secret `HF_TOKEN` (a Hugging
 Face token with write access to the emkay-voice organisation), which an
 owner adds by hand.
 
+## Questions and ideas
+
+Ask, share an idea or show what you made in [Plugins & Voices](https://github.com/orgs/emkay-voice/discussions/categories/plugins-voices) in Emkay's discussions – reading needs no account. Something that doesn't work goes in this repo's [issues](https://github.com/emkay-voice/stt-models/issues).
+
 ## License
 
 The tools here are Apache-2.0. Each converted model keeps the license of
