@@ -1,4 +1,4 @@
-# stt-models
+# <img src='https://raw.githubusercontent.com/emkay-voice/design/main/icons/stt-models.png' card_color='#000000' width='50' height='50' style='vertical-align:bottom'/> stt-models
 
 Speech recognition models for [Emkay](https://github.com/emkay-voice/emkay),
 OpenVoiceOS in the browser: the tools that convert a model to ONNX for
